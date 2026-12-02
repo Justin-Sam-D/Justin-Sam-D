@@ -4,13 +4,13 @@
 
 <img src="https://github.com/Justin-Sam-D.png" width="150" style="border-radius:50%;border:4px solid #0969da"/>
 
-# Hi there, I'm Justin Sam
+
 
 **Justin Sam**
 
 *IT Professional*
 
-[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://Linkedin.com/in/justin-sam1) [![GITHUB](https://img.shields.io/badge/GITHUB-%40Justin-Sam-D-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Justin-Sam-D) [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Samjustin0311@gmail.com)
+[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://Linkedin.com/in/justin-sam1) [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Samjustin0311@gmail.com)
 
 </div>
 
