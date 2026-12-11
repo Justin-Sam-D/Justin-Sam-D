@@ -34,7 +34,7 @@
 |---|---|---|---|
 | CompTia A+ | CompTia | [Verify](https://www.credly.com/badges/7d62a7ae-3514-4202-ba97-dce1511462f0/public_url) | — |
 | CompTia Network+ | CompTia | [Verify](https://www.credly.com/badges/734ee32c-000c-450f-b18a-46cd72435fb9/public_url) | — |
-| CompTia Security+ | CompTia | [Verify](https://www.credly.com/badges/e6adea31-8dff-4785-b66e-db70a054a665/public_url) | — | 
+| CompTia Security+ | CompTia | [Verify](https://www.credly.com/badges/e6adea31-8dff-4785-b66e-db70a054a665/public_url) | ![Security+ Badge](https://github.com/Justin-Sam-D/Justin-Sam-D/blob/a5c7d2b60ca69f8da06163068f634b875918f701/Images/Security%2B-png.png) | 
 ---
 
 ## Course Portfolio
